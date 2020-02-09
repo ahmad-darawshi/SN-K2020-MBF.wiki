@@ -18,8 +18,13 @@
      * Configure master-item and use predefined item-view
      * Configure button (writeback action) on incident record - change incident status
 5. Configure icon-section
-6. Configure chart section
+6. Configure chart section (optional - **dependes** on left time)
      * Configure line chart
      * Configure chart screen
      * Configure navigation button - redirect from chart to chart screen 
      
+## We will supply the following:
+1. Step by step guid 
+2. Elements creation order and application elements map 
+4. Screenshots
+5. data set - scopedup data.
