@@ -24,7 +24,7 @@
      * Configure navigation button - redirect from chart to chart screen 
      
 ## We will supply the following:
-1. Step by step guid 
-2. Elements creation order and application elements map 
+1. Step by step guid: how to guid
+2. Application elements map
 4. Screenshots
 5. data set - scopedup data.
